@@ -84,7 +84,7 @@ export default class PackageXmlCombinerApex extends LightningElement {
             this.showToast('Success', 'Package XML combined successfully!', 'success');
             
         } catch (error) {
-            this.errorMessage = `Error processing XML: ${error.body ? error.body.message : error.message}`;
+            this.errorMessage = `Errorr processing XML: ${error.body ? error.body.message : error.message}`;
             console.error('XML Processing Error:', error);
             this.showToast('Error', 'Failed to process XML', 'error');
         } finally {
